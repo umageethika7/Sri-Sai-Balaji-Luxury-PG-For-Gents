@@ -44,11 +44,11 @@ export function buildWhatsAppLink(message: string): string {
 
 /** General enquiry: floating button, footer, and the Call / WhatsApp button pairs. */
 export const GENERAL_WHATSAPP_MESSAGE =
-  'Hi! I want to inquire about room availability at Sri Sai Balaji PG. Could you share the sharing options, rent, deposit details and a suitable time to visit?';
+  'Hi! I want to inquire about room availability at Sri Sai Balaji Luxury 𝐆𝐄𝐍𝐓𝐒 𝐏𝐆. Could you share the sharing options, rent, deposit details and a suitable time to visit?';
 
 /** Room card enquiry, e.g. "...a 2-sharing room...". */
 export function roomEnquiryMessage(sharing: number): string {
-  return `Hi! I want to inquire about a ${sharing}-sharing room at Sri Sai Balaji PG. Could you share the availability, rent, deposit details and a suitable time to visit?`;
+  return `Hi! I want to inquire about a ${sharing}-sharing room at Sri Sai Balaji Luxury 𝐆𝐄𝐍𝐓𝐒 𝐏𝐆. Could you share the availability, rent, deposit details and a suitable time to visit?`;
 }
 
 /**
@@ -58,11 +58,11 @@ export function roomEnquiryMessage(sharing: number): string {
 export function visitEnquiryMessage(sharing: number | 'unsure' | null, timing: string): string {
   const preference =
     sharing === 'unsure'
-      ? 'I want to inquire about rooms at Sri Sai Balaji PG and would like help choosing a sharing option.'
+      ? 'I want to inquire about rooms at Sri Sai Balaji Luxury 𝐆𝐄𝐍𝐓𝐒 𝐏𝐆 and would like help choosing a sharing option.'
       : sharing
-        ? `I want to inquire about a ${sharing}-sharing room at Sri Sai Balaji PG.`
-        : 'I want to inquire about rooms at Sri Sai Balaji PG.';
-  const moveIn = timing ? ` My move-in plan: ${timing.toLowerCase()}.` : '';
+        ? `I want to inquire about a ${sharing}-sharing room at Sri Sai Balaji Luxury 𝐆𝐄𝐍𝐓𝐒 𝐏𝐆.`
+        : 'I want to inquire about rooms at Sri Sai Balaji Luxury 𝐆𝐄𝐍𝐓𝐒 𝐏𝐆.';
+  const moveIn = timing ? ` My move-in plan ${timing.toLowerCase()}.` : '';
   return `Hi! ${preference}${moveIn} Could you share the availability, rent, deposit details and a suitable time to visit?`;
 }
 
